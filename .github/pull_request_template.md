@@ -14,6 +14,10 @@
 - [ ] Patches included in this PR have been reviewed and meet the same criteria.
 - [ ] CI checks (tests, linting, coding standards) have passed successfully.
 
+### Before "Ready for UAT" (reviewer)
+- [ ] I have tested the change myself from the user's point of view (on the PR environment or locally), not only reviewed the code.
+- [ ] My review comment says what to look out for when testing: steps, affected pages or roles, edge cases. "Code review OK" alone is not enough.
+
 ### Functional
 - [ ] The feature works as specified (locally or on the test environment).
 - [ ] The feature works on all supported browsers and devices (mobile and desktop).
